@@ -31,3 +31,6 @@ coverage
 
 # Local Netlify folder
 .netlify
+
+# Claude Code personal settings for this machine
+.claude/settings.local.json
